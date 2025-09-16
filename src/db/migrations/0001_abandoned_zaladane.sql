@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX "contents_account_externalid_unique" ON "contents" USING btree ("account_id","external_id");
